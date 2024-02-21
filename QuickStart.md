@@ -1,4 +1,3 @@
-# Quick Start
 there are some steps
 ## Set up stable diffusion web ui
 
