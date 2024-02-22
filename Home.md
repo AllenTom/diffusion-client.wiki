@@ -5,5 +5,16 @@ Welcome to the diffusion-client wiki! More wiki page is still being created
 
 [quick start](https://github.com/AllenTom/diffusion-client/wiki/QuickStart) will show you how to generate image,in a fast way
 
+## Base
+- [Base useage](https://github.com/AllenTom/diffusion-client/wiki/Basic)
 ## Prompt
-1. [Build prompt](https://github.com/AllenTom/diffusion-client/wiki/Build-prompt-words)
+- [Build prompt](https://github.com/AllenTom/diffusion-client/wiki/Build-prompt-words)
+
+## Extensions
+
+- [Adetailer](https://github.com/AllenTom/diffusion-client/wiki/Extension-%E2%80%90-Adetailer)
+- [ControlNet](https://github.com/AllenTom/diffusion-client/wiki/Extension-%E2%80%90-ControlNet)
+- [Hiresfix](https://github.com/AllenTom/diffusion-client/wiki/Extension-%E2%80%90-Hires-fix)
+- [Reactor (face swap)](https://github.com/AllenTom/diffusion-client/wiki/Extension-%E2%80%90-Reactor)
+- [X/Y/Z script](https://github.com/AllenTom/diffusion-client/wiki/Extension-%E2%80%90-XYZ)
+
