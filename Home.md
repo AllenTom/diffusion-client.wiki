@@ -18,3 +18,7 @@ Welcome to the diffusion-client wiki! More wiki page is still being created
 - [Reactor (face swap)](https://github.com/AllenTom/diffusion-client/wiki/Extension-%E2%80%90-Reactor)
 - [X/Y/Z script](https://github.com/AllenTom/diffusion-client/wiki/Extension-%E2%80%90-XYZ)
 
+## Management
+
+- [Model management](https://github.com/AllenTom/diffusion-client/wiki/Model-management)
+- [Lora management](https://github.com/AllenTom/diffusion-client/wiki/Lora-management)
