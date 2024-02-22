@@ -10,4 +10,4 @@ Select the X axis and Y axis, and set parameters.
 
 Generate image
 
-<img width="332" alt="image" src="https://github.com/AllenTom/diffusion-client/assets/7824261/e116d06c-31bf-4b30-9d06-42802ae01c22">
+<img width="240" alt="image" src="https://github.com/AllenTom/diffusion-client/assets/7824261/e116d06c-31bf-4b30-9d06-42802ae01c22">
