@@ -10,6 +10,7 @@ Welcome to the diffusion-client wiki! More wiki page is still being created
 - [Img2Img](https://github.com/AllenTom/diffusion-client/wiki/Image-to-image)
 ## Prompt
 - [Build prompt](https://github.com/AllenTom/diffusion-client/wiki/Build-prompt-words)
+- [Manage prompt library](https://github.com/AllenTom/diffusion-client/wiki/Prompt-management)
 
 ## Extensions
 
@@ -18,6 +19,7 @@ Welcome to the diffusion-client wiki! More wiki page is still being created
 - [Hiresfix](https://github.com/AllenTom/diffusion-client/wiki/Extension-%E2%80%90-Hires-fix)
 - [Reactor (face swap)](https://github.com/AllenTom/diffusion-client/wiki/Extension-%E2%80%90-Reactor)
 - [X/Y/Z script](https://github.com/AllenTom/diffusion-client/wiki/Extension-%E2%80%90-XYZ)
+- [Regional prompter](https://github.com/AllenTom/diffusion-client/wiki/Extension-%E2%80%90-Regional-prompter)
 
 ## Management
 
