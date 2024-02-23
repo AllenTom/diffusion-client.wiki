@@ -1,5 +1,9 @@
 ControlNet is an important extension and has been added into the application
 
+## Requirement
+
+The sdw needs to install the [ControlNet extension](https://github.com/lllyasviel/ControlNet) for take effect.
+
 ## Preprocess ControlNet image
 
 Enter the ControlNet preprocessing in the `Tools` tab
