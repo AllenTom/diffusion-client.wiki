@@ -7,6 +7,7 @@ Welcome to the diffusion-client wiki! More wiki page is still being created
 
 ## Base
 - [Base useage](https://github.com/AllenTom/diffusion-client/wiki/Basic)
+- [Img2Img](https://github.com/AllenTom/diffusion-client/wiki/Image-to-image)
 ## Prompt
 - [Build prompt](https://github.com/AllenTom/diffusion-client/wiki/Build-prompt-words)
 
