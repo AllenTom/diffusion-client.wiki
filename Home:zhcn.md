@@ -6,7 +6,7 @@
 
 ## 基础
 - [基础使用](https://github.com/AllenTom/diffusion-client/wiki/%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C)
-## Prompt
+## 提示词
 - [构造提示词](https://github.com/AllenTom/diffusion-client/wiki/%E6%9E%84%E9%80%A0%E6%8F%90%E7%A4%BA%E8%AF%8D)
 
 ## 插件
