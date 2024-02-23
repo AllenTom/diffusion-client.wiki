@@ -1,5 +1,9 @@
 ControlNet 是重要的功能，已经被适配加入应用中
 
+## 需求
+sdw 的服务端需要安装[ControlNet 插件](https://github.com/lllyasviel/ControlNet)才能生效
+
+
 ## 预处理 ControlNet
 
 在工具界面中进入 ControlNet 预处理标签
