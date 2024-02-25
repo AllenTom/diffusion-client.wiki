@@ -1,5 +1,9 @@
 Adapted to the Adetailer extension, it can be used on the App.
 
+## Requirement
+
+Before using this Feature, please make sure you have installed the [adetailer extension](https://github.com/Bing-su/adetailer) on sdw
+
 ## Edit parameters
 
 In the parameter panel, switch to the Adetailer panel and modify the parameters.
