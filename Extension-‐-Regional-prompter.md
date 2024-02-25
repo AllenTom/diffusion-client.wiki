@@ -1,6 +1,9 @@
 The depend on the [sd-webui-regional-prompter extension](https://github.com/hako-mikan/sd-webui-regional-prompter)
+## Reqiure
 
 Please use this extension when the server is installed, otherwise it will not take effect.
+
+Please make sure you have installed the [sd-webui-regional-prompter extension](https://github.com/hako-mikan/sd-webui-regional-prompter) on sdw
 
 ## Edit regional
 
