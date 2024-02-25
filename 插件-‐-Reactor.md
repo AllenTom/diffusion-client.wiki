@@ -1,5 +1,8 @@
 适配至 Reactor 插件，可以实现图片的换脸
 
+## 需求
+在使用这个功能前，请确保已经在 sdw 上安装了[reactor插件](https://github.com/Gourieff/sd-webui-reactor)
+
 ## 配置
 
 打开参数面板，切换至换脸标签页。设置所需的参数。
