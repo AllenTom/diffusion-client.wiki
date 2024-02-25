@@ -1,5 +1,10 @@
 Adapted to the Reactor extension, you can swap the face of pictures
 
+## Reqiurement
+
+Before using this Feature, please make sure you have installed the [reactor extension](https://github.com/Gourieff/sd-webui-reactor) on sdw
+
+
 ## Edit parameters
 
 Open the parameter panel and switch to the `Reactor` tab.
