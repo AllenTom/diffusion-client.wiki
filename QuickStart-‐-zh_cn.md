@@ -13,6 +13,16 @@ there are some steps
 
 如果还有其他的启动参数，比如`--xformers`等。你需要确保这两个参数被放进启动参数中即可
 
+## 从 sd-webui-aki 启动
+
+如果用的是这种启动方式而不是命令行，请按照下图配置
+
+![](https://github.com/AllenTom/diffusion-client/assets/7824261/0dce4cc7-bf01-4d10-be5a-cbe523743b73)
+
+确保这两个选项被开启即可
+
+
+
 ## 找到服务的访问地址
 
 一般来说在同一个局域网(wifi路由器)下，手机和服务端的 app实在同一个局域网下的。
