@@ -12,6 +12,15 @@ Full command in windows `.\webui.bat --api --listen`
 
 If there are other startup parameters,like `--xformers` etc, you can also add them. Just make sure that the two flags above are added.
 
+## If Use sd-webui-aki
+
+If you use sd-webui-aki to start instead of the command line, please follow the settings.
+
+<img src="https://github.com/AllenTom/diffusion-client/assets/7824261/f25d71aa-cf6e-43ea-8c1a-bb56d5aee827"/>
+
+Enable two options to run.
+
+
 ## Connect to service
 
 Make sure your phone and service running in same local network,or it can accessible from other network.
